@@ -1,0 +1,16 @@
+# Dependências do Projeto Malware Educacional
+# ==========================================
+# Instale com: pip install -r requirements.txt
+
+# Criptografia (para ransomware simulado)
+cryptography==42.0.5
+
+# Captura de teclado (para keylogger simulado)
+pynput==1.7.6
+
+# Envio de emails (opcional - para keylogger com transmissão)
+# Já incluído no Python padrão, mas listado para referência
+# smtplib - biblioteca padrão do Python
+
+# Utilitários adicionais (opcionais)
+# pyinstaller==6.3.0  # Para criar executáveis (descomente se necessário)
